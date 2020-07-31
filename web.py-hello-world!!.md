@@ -1,5 +1,3 @@
-# web.py hello world!
-
 `code`
 
     import web
