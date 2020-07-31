@@ -3,7 +3,7 @@
 |No.  | Name  | Description | Link |
 |---|---|---|---|
 | 00 | web.py| Hello world with [web.py](https://webpy.org) | [link](https://github.com/salvadorhm/python_snippeds/wiki/0.--web.py-hello-world!!) |
-| 01 | MySQL connection | MySQL or MariaDB connection config | |
+| 01 | MySQL connection | MySQL or MariaDB connection config | [link](https://github.com/salvadorhm/python_snippeds/wiki/1.-MySQL-connection) |
 | 02 | MySQL select | MySQL select query | |
 | 03 | MySQL search | MySQL search query | |
 | 04 | MySQL insert | MySQL insert query | |
