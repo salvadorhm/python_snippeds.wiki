@@ -6,6 +6,6 @@
 | 01 | MySQL connection | MySQL or MariaDB connection config | [link](https://github.com/salvadorhm/python_snippeds/wiki/1.-MySQL-connection) |
 | 02 | MySQL select | MySQL select query | [link](https://github.com/salvadorhm/python_snippeds/wiki/2.-MySQL-Select) |
 | 03 | MySQL search | MySQL search query | [link](https://github.com/salvadorhm/python_snippeds/wiki/3.-MySQL-Search) |
-| 04 | MySQL insert | MySQL insert query | |
+| 04 | MySQL insert | MySQL insert query | [link](https://github.com/salvadorhm/python_snippeds/wiki/4.-MySQL-Insert) |
 | 05 | MySQL update | MySQL update query | |
 | 06 | MySQL delete | MySQL delete query | |
