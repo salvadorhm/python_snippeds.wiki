@@ -9,3 +9,4 @@
 | 04 | MySQL insert | MySQL insert query | [link](https://github.com/salvadorhm/python_snippeds/wiki/4.-MySQL-Insert) |
 | 05 | MySQL update | MySQL update query | [link](https://github.com/salvadorhm/python_snippeds/wiki/5.-MySQL-Update) |
 | 06 | MySQL delete | MySQL delete query | [link](https://github.com/salvadorhm/python_snippeds/wiki/6.-MySQL-delete) |
+| 07 | MySQL script | MySQL demo script | [link](https://github.com/salvadorhm/python_snippeds/wiki/7.-MySQL-file) |
